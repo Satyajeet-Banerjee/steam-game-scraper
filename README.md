@@ -40,11 +40,6 @@ Python-dotenv (for environment variables)
 
 Chrome WebDriver
 
-
-
-📁 Project Structure
-steam-price-tracker/│├── main.py├── .gitignore├── .env├── requirements.txt│├── utils/│   └── config.py│├── scraper/│   └── steam_scraper.py│└── drivers/ (optional)
-
 ⚙️ Setup Instructions
 1. Clone the repository
 git clone https://github.com/Satyajeet-Banerjee/steam-game-scraper
